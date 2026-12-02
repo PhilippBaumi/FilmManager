@@ -3,6 +3,7 @@
     x:Class="FilmManager.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:mi="http://www.aathifmahir.com/dotnet/2022/maui/icons"
     xmlns:local="clr-namespace:FilmManager"
     Title="FilmManager"
     BackgroundColor="{StaticResource Primary}"
@@ -14,14 +15,18 @@
             <Grid
                 HeightRequest="44"
                 Padding="16,0"
-                Margin="0"
-                RowSpacing="0"
-                ColumnSpacing="0">
+                ColumnDefinitions="24,*"
+                ColumnSpacing="12">
 
+                <Image Grid.Column="0"
+                       Source="{Binding FlyoutIcon}"
+                       Margin="0"
+                       WidthRequest="24"
+                       HeightRequest="24"
+                       VerticalOptions="Center"/>
                 <Label
+                    Grid.Column="1"
                     Text="{Binding Title}"
-                    Margin="0"
-                    Padding="0"
                     FontSize="14"
                     TextColor="{AppThemeBinding Light=Black, Dark=White}"
                     HorizontalOptions="Start"
@@ -33,48 +38,128 @@
     </Shell.ItemTemplate>
 
     <FlyoutItem Title="{x:Static strings:AppResources.home}">
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=Home}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=Home20}" Size="24" />
+                </On> 
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="startNav"
                       Route="Home"
                       ContentTemplate="{DataTemplate local:MainPage}"/>
     </FlyoutItem>
 
     <FlyoutItem Title="{x:Static strings:AppResources.overview}">
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=ViewList}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=List20}" Size="24" />
+                </On>
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="overviewNav"  
                       Route="Overview" 
                       ContentTemplate="{DataTemplate local:OverviewPage}"/>
     </FlyoutItem>
 
     <FlyoutItem Title="Details">
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=Info}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=Info20}" Size="24" />
+                </On>
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="detailNav"  
                       Route="Detail" 
                       ContentTemplate="{DataTemplate local:DetailPage}"/>
     </FlyoutItem>
 
     <FlyoutItem Title="{x:Static strings:AppResources.saveLoad}">
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=Save}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=Save20}" Size="24" />
+                </On>
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="saveLoadNav"  
                       Route="SaveLoad" 
                       ContentTemplate="{DataTemplate local:SaveLoadPage}"/>
     </FlyoutItem>
 
     <FlyoutItem Title="{x:Static strings:AppResources.watchedWatchlist}">
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=Bookmark}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=Bookmark20}" Size="24" />
+                </On>
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="watchlistWatchedNav"   
                       Route="Watchlist" 
                       ContentTemplate="{DataTemplate local:WatchlistWatchedPage}"/>
     </FlyoutItem>
 
     <FlyoutItem Title="{x:Static strings:AppResources.collection}">
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=Movie}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=MoviesAndTv20}" Size="24" />
+                </On>
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="collectionNav"  
                       Route="Collection" 
                       ContentTemplate="{DataTemplate local:CollectionPage}"/>
     </FlyoutItem>
 
     <FlyoutItem Title="{x:Static strings:AppResources.search}" >
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=Search}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=Search20}" Size="24" />
+                </On>
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="searchNav" 
                       Route="Search" 
                       ContentTemplate="{DataTemplate local:SearchPage}"/>
     </FlyoutItem>
 
     <FlyoutItem Title="Cast">
+        <FlyoutItem.FlyoutIcon>
+            <OnPlatform x:TypeArguments="ImageSource">
+                <On Platform="Android">
+                    <FontImageSource Glyph="{mi:MaterialRounded Icon=People}" Size="24" />
+                </On>
+                <On Platform="WinUI">
+                    <FontImageSource Glyph="{mi:Fluent Icon=People20}" Size="24" />
+                </On>
+            </OnPlatform>
+        </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="castNav"  
                       Route="Cast" 
                       ContentTemplate="{DataTemplate local:CastPage}"/>
@@ -91,12 +176,32 @@
         <Grid HeightRequest="56" 
               Margin="8,0,8,8" 
               Padding="16,0" 
+              ColumnDefinitions="24,*"
+              ColumnSpacing="12"
               BackgroundColor="Transparent">
             <Grid.GestureRecognizers>
                 <TapGestureRecognizer Tapped="OnSettingsTapped"/>
             </Grid.GestureRecognizers>
-            <Label Text="{x:Static strings:AppResources.settings}" 
-                   VerticalOptions="Center" 
+            <Image Grid.Column="0"
+                   Margin="0"
+                   WidthRequest="24"
+                   HeightRequest="24"
+                   VerticalOptions="Center">
+                <Image.Source>
+                    <OnPlatform x:TypeArguments="ImageSource">
+                        <On Platform="Android">
+                            <FontImageSource Glyph="{mi:MaterialRounded Icon=Settings}" Size="24" />
+                        </On>
+                        <On Platform="WinUI">
+                            <FontImageSource Glyph="{mi:Fluent Icon=Settings20}" Size="24" />
+                        </On>
+                    </OnPlatform>
+                </Image.Source>
+            </Image>
+            <Label Grid.Column="1"
+                   Text="{x:Static strings:AppResources.settings}"
+                   TextColor="{AppThemeBinding Light={StaticResource Black}, Dark={StaticResource White}}"
+                   VerticalOptions="Center"
                    HorizontalOptions="Start" 
                    FontSize="14"/>
         </Grid>

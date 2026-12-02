@@ -35,7 +35,7 @@ public partial class SettingPage : ContentPage
             }
         }
         await Toast.ShowAsync(AppResources.languageChanged, DialogType.Info);
-        Application.Current.MainPage = new AppShell(navigationService);
+        Window.Page = new AppShell(navigationService);
     }
 
     private void HandlePaintSurface(object sender, SKPaintSurfaceEventArgs e)

@@ -48,6 +48,12 @@
 		<NeutralLanguage>de-AT</NeutralLanguage>
 		<DefaultLanguage>de</DefaultLanguage>
 		<GenerateSatelliteAssembliesForCore>true</GenerateSatelliteAssembliesForCore>
+
+		<!-- Ensure the Android SDK is found even when it was installed in the default Windows location -->
+		<AndroidSdkDirectory Condition="'$(AndroidSdkDirectory)' == '' and Exists('$(LOCALAPPDATA)\Android\Sdk')">$(LOCALAPPDATA)\Android\Sdk</AndroidSdkDirectory>
+		<AndroidSdkDirectory Condition="'$(AndroidSdkDirectory)' == '' and Exists('$(USERPROFILE)\AppData\Local\Android\Sdk')">$(USERPROFILE)\AppData\Local\Android\Sdk</AndroidSdkDirectory>
+		<JavaSdkDirectory Condition="'$(JavaSdkDirectory)' == '' and Exists('$(ProgramFiles)\Microsoft\jdk-17')">$(ProgramFiles)\Microsoft\jdk-17</JavaSdkDirectory>
+		<JavaSdkDirectory Condition="'$(JavaSdkDirectory)' == '' and Exists('$(ProgramFiles)\Android\Android Studio\jbr')">$(ProgramFiles)\Android\Android Studio\jbr</JavaSdkDirectory>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -84,6 +90,8 @@
 	</ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="AathifMahir.Maui.MauiIcons.Fluent" Version="6.0.0" />
+    <PackageReference Include="AathifMahir.Maui.MauiIcons.Material.Rounded" Version="6.0.0" />
     <PackageReference Include="Dapper" Version="2.1.89" />
     <PackageReference Include="MarketAlly.Dialogs.Maui" Version="1.5.0" />
     <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.14" />

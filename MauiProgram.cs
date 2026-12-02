@@ -5,6 +5,8 @@ using FilmManager.Interfaces;
 using Mopups.Hosting;
 using SkiaSharp.Views.Maui.Controls.Hosting;
 using TMDbLib.Client;
+using MauiIcons.Fluent;
+using MauiIcons.Material.Rounded;
 
 namespace FilmManager
 {
@@ -18,6 +20,8 @@ namespace FilmManager
             builder
                 .UseMauiApp<App>()
                 .UseMauiCommunityToolkit()
+                .UseFluentMauiIcons()
+                .UseMaterialRoundedMauiIcons()
                 .UseSkiaSharp()
                 .ConfigureMopups()
                 .ConfigureFonts(fonts =>
@@ -34,7 +38,6 @@ namespace FilmManager
             builder.Services.AddSingleton<IDatabase>(serviceProvider =>
             {
                 AppPaths paths = serviceProvider.GetRequiredService<AppPaths>();
-                //FileHelper fileHelper = new();
                 return new Database(paths.GetFilePath("FilmManager.db"));
             });
             builder.Services.AddTransient<MainPage>();
