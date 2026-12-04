@@ -1,6 +1,4 @@
-﻿using FilmManager.Resources.Strings.Sprachen;
-using System.Globalization;
-using System.Text.RegularExpressions;
+﻿using System.Globalization;
 using TMDbLib.Objects.Search;
 
 namespace FilmManager.Helpers

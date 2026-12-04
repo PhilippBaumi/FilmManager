@@ -45,7 +45,7 @@
                 </On>
                 <On Platform="WinUI">
                     <FontImageSource Glyph="{mi:Fluent Icon=Home20}" Size="24" />
-                </On> 
+                </On>
             </OnPlatform>
         </FlyoutItem.FlyoutIcon>
         <ShellContent x:Name="startNav"
@@ -207,3 +207,4 @@
         </Grid>
     </Shell.FlyoutFooter>
 </Shell>
+    

@@ -366,4 +366,97 @@
   <data name="objectIsEmpty" xml:space="preserve">
     <value>Object is empty</value>
   </data>
+  <data name="details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="cast" xml:space="preserve">
+    <value>Cast</value>
+  </data>
+  <data name="untitled" xml:space="preserve">
+    <value>Untitled</value>
+  </data>
+  <data name="homeDescription" xml:space="preserve">
+    <value>Discover movies and TV shows and keep track of your personal watchlist.</value>
+  </data>
+  <data name="discoverByGenre" xml:space="preserve">
+    <value>Explore by genre</value>
+  </data>
+  <data name="browseGenres" xml:space="preserve">
+    <value>Load genres</value>
+  </data>
+  <data name="emptyResults" xml:space="preserve">
+    <value>No results found.</value>
+  </data>
+  <data name="emptyList" xml:space="preserve">
+    <value>This list is empty.</value>
+  </data>
+  <data name="searchHint" xml:space="preserve">
+    <value>Enter a movie or TV show title</value>
+  </data>
+  <data name="searchStart" xml:space="preserve">
+    <value>Choose movies or TV shows and search for a title.</value>
+  </data>
+  <data name="loadMore" xml:space="preserve">
+    <value>Load more</value>
+  </data>
+  <data name="theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="tmdbApiKey" xml:space="preserve">
+    <value>TMDb API key</value>
+  </data>
+  <data name="tmdbKeyRequired" xml:space="preserve">
+    <value>Add a TMDb API key in Settings to load movies and TV shows.</value>
+  </data>
+  <data name="tmdbKeySaved" xml:space="preserve">
+    <value>Your TMDb API key was verified and saved.</value>
+  </data>
+  <data name="tmdbKeyError" xml:space="preserve">
+    <value>The TMDb API key could not be saved. Check the key and your network connection.</value>
+  </data>
+  <data name="tmdbKeyConfigured" xml:space="preserve">
+    <value>A key is saved. You can replace it here.</value>
+  </data>
+  <data name="serviceError" xml:space="preserve">
+    <value>The data could not be loaded. Check your settings and network connection.</value>
+  </data>
+  <data name="resetListsConfirm" xml:space="preserve">
+    <value>Delete all entries in the watchlist and watched list?</value>
+  </data>
+  <data name="backupDescription" xml:space="preserve">
+    <value>Choose a format and export or import both lists.</value>
+  </data>
+  <data name="importDescription" xml:space="preserve">
+    <value>Importing replaces both saved lists.</value>
+  </data>
+  <data name="networks" xml:space="preserve">
+    <value>Networks</value>
+  </data>
+  <data name="genres" xml:space="preserve">
+    <value>Genres</value>
+  </data>
+  <data name="homepage" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="exportBackup" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="importBackup" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="loadLocalBackup" xml:space="preserve">
+    <value>Load local backup</value>
+  </data>
+  <data name="selectWatchedFile" xml:space="preserve">
+    <value>Select the watched list file</value>
+  </data>
+  <data name="selectWatchlistFile" xml:space="preserve">
+    <value>Select the watchlist file</value>
+  </data>
+  <data name="invalidBackup" xml:space="preserve">
+    <value>The selected file does not match the backup format.</value>
+  </data>
+  <data name="backupError" xml:space="preserve">
+    <value>The operation failed. Check the file format and access permissions.</value>
+  </data>
 </root>

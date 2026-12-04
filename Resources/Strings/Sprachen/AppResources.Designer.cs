@@ -8,10 +8,11 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace FilmManager.Resources.Strings.Sprachen {
+namespace FilmManager.Resources.Strings.Sprachen
+{
     using System;
-    
-    
+
+
     /// <summary>
     ///   Eine stark typisierte Ressourcenklasse zum Suchen von lokalisierten Zeichenfolgen usw.
     /// </summary>
@@ -22,683 +23,833 @@ namespace FilmManager.Resources.Strings.Sprachen {
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    internal class AppResources {
-        
+    internal class AppResources
+    {
+
         private static global::System.Resources.ResourceManager resourceMan;
-        
+
         private static global::System.Globalization.CultureInfo resourceCulture;
-        
+
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        internal AppResources() {
+        internal AppResources()
+        {
         }
-        
+
         /// <summary>
         ///   Gibt die zwischengespeicherte ResourceManager-Instanz zurück, die von dieser Klasse verwendet wird.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Resources.ResourceManager ResourceManager {
-            get {
-                if (object.ReferenceEquals(resourceMan, null)) {
+        internal static global::System.Resources.ResourceManager ResourceManager
+        {
+            get
+            {
+                if (object.ReferenceEquals(resourceMan, null))
+                {
                     global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("FilmManager.Resources.Strings.Sprachen.AppResources", typeof(AppResources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
             }
         }
-        
+
         /// <summary>
         ///   Überschreibt die CurrentUICulture-Eigenschaft des aktuellen Threads für alle
         ///   Ressourcenzuordnungen, die diese stark typisierte Ressourcenklasse verwenden.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Globalization.CultureInfo Culture {
-            get {
+        internal static global::System.Globalization.CultureInfo Culture
+        {
+            get
+            {
                 return resourceCulture;
             }
-            set {
+            set
+            {
                 resourceCulture = value;
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Zu gesehen hinzufügen ähnelt.
         /// </summary>
-        internal static string addToWatched {
-            get {
+        internal static string addToWatched
+        {
+            get
+            {
                 return ResourceManager.GetString("addToWatched", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Zu Merkliste hinzufügen ähnelt.
         /// </summary>
-        internal static string addToWatchlist {
-            get {
+        internal static string addToWatchlist
+        {
+            get
+            {
                 return ResourceManager.GetString("addToWatchlist", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Durchschnittsbewertung ähnelt.
         /// </summary>
-        internal static string averageVote {
-            get {
+        internal static string averageVote
+        {
+            get
+            {
                 return ResourceManager.GetString("averageVote", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Hintergründe ähnelt.
         /// </summary>
-        internal static string backdrops {
-            get {
+        internal static string backdrops
+        {
+            get
+            {
                 return ResourceManager.GetString("backdrops", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Biografie ähnelt.
         /// </summary>
-        internal static string biography {
-            get {
+        internal static string biography
+        {
+            get
+            {
                 return ResourceManager.GetString("biography", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Geburtstag ähnelt.
         /// </summary>
-        internal static string birthday {
-            get {
+        internal static string birthday
+        {
+            get
+            {
                 return ResourceManager.GetString("birthday", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Kann nicht zu Details navigieren! ähnelt.
         /// </summary>
-        internal static string cantNavigateToDetails {
-            get {
+        internal static string cantNavigateToDetails
+        {
+            get
+            {
                 return ResourceManager.GetString("cantNavigateToDetails", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Kann nicht zu Übersicht navigieren! ähnelt.
         /// </summary>
-        internal static string cantNavigateToOverview {
-            get {
+        internal static string cantNavigateToOverview
+        {
+            get
+            {
                 return ResourceManager.GetString("cantNavigateToOverview", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Schließen ähnelt.
         /// </summary>
-        internal static string close {
-            get {
+        internal static string close
+        {
+            get
+            {
                 return ResourceManager.GetString("close", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Sammlung ähnelt.
         /// </summary>
-        internal static string collection {
-            get {
+        internal static string collection
+        {
+            get
+            {
                 return ResourceManager.GetString("collection", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die wirklich löschen? ähnelt.
         /// </summary>
-        internal static string confirmDelete {
-            get {
+        internal static string confirmDelete
+        {
+            get
+            {
                 return ResourceManager.GetString("confirmDelete", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Anzahl Bewertungen ähnelt.
         /// </summary>
-        internal static string countVote {
-            get {
+        internal static string countVote
+        {
+            get
+            {
                 return ResourceManager.GetString("countVote", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Produzenten ähnelt.
         /// </summary>
-        internal static string createdBy {
-            get {
+        internal static string createdBy
+        {
+            get
+            {
                 return ResourceManager.GetString("createdBy", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Dunkel ähnelt.
         /// </summary>
-        internal static string dark {
-            get {
+        internal static string dark
+        {
+            get
+            {
                 return ResourceManager.GetString("dark", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Datenbank Pfad darf nicht leer sein.  ähnelt.
         /// </summary>
-        internal static string databasePathError {
-            get {
+        internal static string databasePathError
+        {
+            get
+            {
                 return ResourceManager.GetString("databasePathError", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Datum ist in der Zukunft ähnelt.
         /// </summary>
-        internal static string dateIsFuture {
-            get {
+        internal static string dateIsFuture
+        {
+            get
+            {
                 return ResourceManager.GetString("dateIsFuture", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Löschen ähnelt.
         /// </summary>
-        internal static string delete {
-            get {
+        internal static string delete
+        {
+            get
+            {
                 return ResourceManager.GetString("delete", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Beschreibung ähnelt.
         /// </summary>
-        internal static string description {
-            get {
+        internal static string description
+        {
+            get
+            {
                 return ResourceManager.GetString("description", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die  existiert nicht! ähnelt.
         /// </summary>
-        internal static string doesNotExists {
-            get {
+        internal static string doesNotExists
+        {
+            get
+            {
                 return ResourceManager.GetString("doesNotExists", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Englisch ähnelt.
         /// </summary>
-        internal static string english {
-            get {
+        internal static string english
+        {
+            get
+            {
                 return ResourceManager.GetString("english", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Die Datei  ähnelt.
         /// </summary>
-        internal static string file {
-            get {
+        internal static string file
+        {
+            get
+            {
                 return ResourceManager.GetString("file", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Dateipfad darf nicht leer sein.  ähnelt.
         /// </summary>
-        internal static string filePathEmpty {
-            get {
+        internal static string filePathEmpty
+        {
+            get
+            {
                 return ResourceManager.GetString("filePathEmpty", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Schreiben/Lesen ähnelt.
         /// </summary>
-        internal static string filesOptions {
-            get {
+        internal static string filesOptions
+        {
+            get
+            {
                 return ResourceManager.GetString("filesOptions", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Für Erwachsene ähnelt.
         /// </summary>
-        internal static string forAdults {
-            get {
+        internal static string forAdults
+        {
+            get
+            {
                 return ResourceManager.GetString("forAdults", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Geschlecht ähnelt.
         /// </summary>
-        internal static string gender {
-            get {
+        internal static string gender
+        {
+            get
+            {
                 return ResourceManager.GetString("gender", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Deutsch ähnelt.
         /// </summary>
-        internal static string german {
-            get {
+        internal static string german
+        {
+            get
+            {
                 return ResourceManager.GetString("german", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Start ähnelt.
         /// </summary>
-        internal static string home {
-            get {
+        internal static string home
+        {
+            get
+            {
                 return ResourceManager.GetString("home", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Index kleiner als 0 ähnelt.
         /// </summary>
-        internal static string indexLessThanZero {
-            get {
+        internal static string indexLessThanZero
+        {
+            get
+            {
                 return ResourceManager.GetString("indexLessThanZero", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Erfolgreich hinzugefügt! ähnelt.
         /// </summary>
-        internal static string insertSuccess {
-            get {
+        internal static string insertSuccess
+        {
+            get
+            {
                 return ResourceManager.GetString("insertSuccess", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Bereich ähnelt.
         /// </summary>
-        internal static string knownForDepartment {
-            get {
+        internal static string knownForDepartment
+        {
+            get
+            {
                 return ResourceManager.GetString("knownForDepartment", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Sprache ähnelt.
         /// </summary>
-        internal static string language {
-            get {
+        internal static string language
+        {
+            get
+            {
                 return ResourceManager.GetString("language", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Sprache wurde geändert!  ähnelt.
         /// </summary>
-        internal static string languageChanged {
-            get {
+        internal static string languageChanged
+        {
+            get
+            {
                 return ResourceManager.GetString("languageChanged", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Hell ähnelt.
         /// </summary>
-        internal static string light {
-            get {
+        internal static string light
+        {
+            get
+            {
                 return ResourceManager.GetString("light", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Links zu Medien ähnelt.
         /// </summary>
-        internal static string linksToMedia {
-            get {
+        internal static string linksToMedia
+        {
+            get
+            {
                 return ResourceManager.GetString("linksToMedia", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Laden ähnelt.
         /// </summary>
-        internal static string load {
-            get {
+        internal static string load
+        {
+            get
+            {
                 return ResourceManager.GetString("load", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Lade 500 Seiten ähnelt.
         /// </summary>
-        internal static string load5HundredPages {
-            get {
+        internal static string load5HundredPages
+        {
+            get
+            {
                 return ResourceManager.GetString("load5HundredPages", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Geladen ähnelt.
         /// </summary>
-        internal static string loaded {
-            get {
+        internal static string loaded
+        {
+            get
+            {
                 return ResourceManager.GetString("loaded", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Wird geladen ähnelt.
         /// </summary>
-        internal static string loading {
-            get {
+        internal static string loading
+        {
+            get
+            {
                 return ResourceManager.GetString("loading", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Als gesehen markieren ähnelt.
         /// </summary>
-        internal static string markAsWatched {
-            get {
+        internal static string markAsWatched
+        {
+            get
+            {
                 return ResourceManager.GetString("markAsWatched", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Als gesehen markiert ähnelt.
         /// </summary>
-        internal static string markedAsWatched {
-            get {
+        internal static string markedAsWatched
+        {
+            get
+            {
                 return ResourceManager.GetString("markedAsWatched", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Willst du speichern oder laden? ähnelt.
         /// </summary>
-        internal static string messageFiles {
-            get {
+        internal static string messageFiles
+        {
+            get
+            {
                 return ResourceManager.GetString("messageFiles", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Film ähnelt.
         /// </summary>
-        internal static string movie {
-            get {
+        internal static string movie
+        {
+            get
+            {
                 return ResourceManager.GetString("movie", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Filme ähnelt.
         /// </summary>
-        internal static string movies {
-            get {
+        internal static string movies
+        {
+            get
+            {
                 return ResourceManager.GetString("movies", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Datenbank neu erstellt ähnelt.
         /// </summary>
-        internal static string newGeneratedDatabase {
-            get {
+        internal static string newGeneratedDatabase
+        {
+            get
+            {
                 return ResourceManager.GetString("newGeneratedDatabase", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Nein ähnelt.
         /// </summary>
-        internal static string no {
-            get {
+        internal static string no
+        {
+            get
+            {
                 return ResourceManager.GetString("no", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Kein gewählter Film oder Serie ähnelt.
         /// </summary>
-        internal static string noChoosenMovieOrSerie {
-            get {
+        internal static string noChoosenMovieOrSerie
+        {
+            get
+            {
                 return ResourceManager.GetString("noChoosenMovieOrSerie", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Keine Sammlung ähnelt.
         /// </summary>
-        internal static string noCollection {
-            get {
+        internal static string noCollection
+        {
+            get
+            {
                 return ResourceManager.GetString("noCollection", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Nicht entfernt! ähnelt.
         /// </summary>
-        internal static string notRemoved {
-            get {
+        internal static string notRemoved
+        {
+            get
+            {
                 return ResourceManager.GetString("notRemoved", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Anzahl Episoden ähnelt.
         /// </summary>
-        internal static string numberOfEpisodes {
-            get {
+        internal static string numberOfEpisodes
+        {
+            get
+            {
                 return ResourceManager.GetString("numberOfEpisodes", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Anzahl Staffeln ähnelt.
         /// </summary>
-        internal static string numberOfSeasons {
-            get {
+        internal static string numberOfSeasons
+        {
+            get
+            {
                 return ResourceManager.GetString("numberOfSeasons", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Objekt hat keinen Wert ähnelt.
         /// </summary>
-        internal static string objectIsEmpty {
-            get {
+        internal static string objectIsEmpty
+        {
+            get
+            {
                 return ResourceManager.GetString("objectIsEmpty", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Originalsprache ähnelt.
         /// </summary>
-        internal static string originalLanguage {
-            get {
+        internal static string originalLanguage
+        {
+            get
+            {
                 return ResourceManager.GetString("originalLanguage", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Original Titel ähnelt.
         /// </summary>
-        internal static string originalTitle {
-            get {
+        internal static string originalTitle
+        {
+            get
+            {
                 return ResourceManager.GetString("originalTitle", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Produzierland ähnelt.
         /// </summary>
-        internal static string origionCountry {
-            get {
+        internal static string origionCountry
+        {
+            get
+            {
                 return ResourceManager.GetString("origionCountry", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Überblick ähnelt.
         /// </summary>
-        internal static string overview {
-            get {
+        internal static string overview
+        {
+            get
+            {
                 return ResourceManager.GetString("overview", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Geburtsort ähnelt.
         /// </summary>
-        internal static string placeOfBirth {
-            get {
+        internal static string placeOfBirth
+        {
+            get
+            {
                 return ResourceManager.GetString("placeOfBirth", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Berühmtheit ähnelt.
         /// </summary>
-        internal static string popularity {
-            get {
+        internal static string popularity
+        {
+            get
+            {
                 return ResourceManager.GetString("popularity", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Produktionsunternehmen ähnelt.
         /// </summary>
-        internal static string productionCompanies {
-            get {
+        internal static string productionCompanies
+        {
+            get
+            {
                 return ResourceManager.GetString("productionCompanies", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Empfehlungen ähnelt.
         /// </summary>
-        internal static string recommendations {
-            get {
+        internal static string recommendations
+        {
+            get
+            {
                 return ResourceManager.GetString("recommendations", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Veröffentlichungsdatum ähnelt.
         /// </summary>
-        internal static string releaseDate {
-            get {
+        internal static string releaseDate
+        {
+            get
+            {
                 return ResourceManager.GetString("releaseDate", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Entfernen ähnelt.
         /// </summary>
-        internal static string remove {
-            get {
+        internal static string remove
+        {
+            get
+            {
                 return ResourceManager.GetString("remove", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Entfernt! ähnelt.
         /// </summary>
-        internal static string removed {
-            get {
+        internal static string removed
+        {
+            get
+            {
                 return ResourceManager.GetString("removed", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Datenbank zurücksetzen ähnelt.
         /// </summary>
-        internal static string resetDatabase {
-            get {
+        internal static string resetDatabase
+        {
+            get
+            {
                 return ResourceManager.GetString("resetDatabase", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Speichern ähnelt.
         /// </summary>
-        internal static string save {
-            get {
+        internal static string save
+        {
+            get
+            {
                 return ResourceManager.GetString("save", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Gespeichert ähnelt.
         /// </summary>
-        internal static string saved {
-            get {
+        internal static string saved
+        {
+            get
+            {
                 return ResourceManager.GetString("saved", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Speichern/Laden ähnelt.
         /// </summary>
-        internal static string saveLoad {
-            get {
+        internal static string saveLoad
+        {
+            get
+            {
                 return ResourceManager.GetString("saveLoad", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Wird gespeichert! ähnelt.
         /// </summary>
-        internal static string saving {
-            get {
+        internal static string saving
+        {
+            get
+            {
                 return ResourceManager.GetString("saving", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Suche ähnelt.
         /// </summary>
-        internal static string search {
-            get {
+        internal static string search
+        {
+            get
+            {
                 return ResourceManager.GetString("search", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Suche Sammlung ähnelt.
         /// </summary>
-        internal static string searchCollectionPlaceholder {
-            get {
+        internal static string searchCollectionPlaceholder
+        {
+            get
+            {
                 return ResourceManager.GetString("searchCollectionPlaceholder", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Serien ähnelt.
         /// </summary>
-        internal static string series {
-            get {
+        internal static string series
+        {
+            get
+            {
                 return ResourceManager.GetString("series", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Einstellungen ähnelt.
         /// </summary>
-        internal static string settings {
-            get {
+        internal static string settings
+        {
+            get
+            {
                 return ResourceManager.GetString("settings", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Zeige Popup ähnelt.
         /// </summary>
@@ -707,7 +858,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("showPopup", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Titel ähnelt.
         /// </summary>
@@ -716,7 +867,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("title", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Zu den Details ähnelt.
         /// </summary>
@@ -725,7 +876,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("toDetails", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Zu viele Seiten!  ähnelt.
         /// </summary>
@@ -734,7 +885,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("tooMuchPages", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Typ ähnelt.
         /// </summary>
@@ -743,7 +894,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("type", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Rückgängig ähnelt.
         /// </summary>
@@ -752,7 +903,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("undo", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Erfolgreich wiederhergestellt ähnelt.
         /// </summary>
@@ -761,7 +912,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("undoSuccess", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Unbekannter Tabellenname ähnelt.
         /// </summary>
@@ -770,7 +921,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("unknownTable", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Gesehen ähnelt.
         /// </summary>
@@ -779,7 +930,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("watched", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Gesehen/Merkliste ähnelt.
         /// </summary>
@@ -788,7 +939,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("watchedWatchlist", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Merkliste ähnelt.
         /// </summary>
@@ -797,7 +948,7 @@ namespace FilmManager.Resources.Strings.Sprachen {
                 return ResourceManager.GetString("watchlist", resourceCulture);
             }
         }
-        
+
         /// <summary>
         ///   Sucht eine lokalisierte Zeichenfolge, die Ja ähnelt.
         /// </summary>
